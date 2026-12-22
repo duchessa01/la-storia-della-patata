@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --testo: #0b110ee7;
+  --lighter: #0b110ed6;
+  --h1: #192533;
+}
+ 
+
+@font-face {
+    font-family: 'Source Serif 4';
+    src: url('./fonts/SourceSerif4-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Source Serif 4';
+    src: url('./fonts/SourceSerif4-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Source Serif 4';
+    src: url('./fonts/SourceSerif4-Italic.ttf') format('truetype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+body{
+    background-color: #f9f9f9;
+    line-height: 1.5;
+    font-family: 'Source Serif 4', serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6, p, ul, ol {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.25rem 0;
+}
+
+article, .wrap {
+    max-width: 45vw;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+article {
+    padding-top: 2rem;
+}
+
+article p {
+    font-size: 1.2em;
+    color: var(--lighter);
+    margin-bottom: 1rem;
+}
+
+.hero {
+    background-image: url(img/hero.png);
+    background-size: contain;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.wrap {
+    background-color: #EDEDED;
+    padding: 2rem 10vh;
+    min-height: 40vh;
+    min-width: 55vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 1rem;
+    color: var(--h1);
+}
+
+.sub-hero {
+    font-size: 1.6rem;
+    color: var(--lighter);
+    margin-bottom: 2rem;
+}
+
+h2 {
+    margin-bottom: 1.4rem;
+    margin-top: 1.75rem;
+}
+
+@media (max-width: 600px){
+    article, .wrap {
+    padding: 2rem 1rem;
+    max-width: none;
+    }
+    .hero{
+    background-repeat: no-repeat;
+    background-size: cover;
+    }
+    h1{
+        font-size: 2.4rem;
+    }
+    .sub-hero{
+        font-size: 1.3rem;
+    }
+    article p{
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+}
